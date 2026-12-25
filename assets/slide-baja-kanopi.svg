@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1C2026"/><stop offset="100%" stop-color="#0D0E12"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F6DC8C"/><stop offset="100%" stop-color="#A8821A"/></linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#D7DEE8"/><stop offset="50%" stop-color="#9BA5B4"/><stop offset="100%" stop-color="#6E7887"/></linearGradient>
+    <radialGradient id="glow" cx="65%" cy="22%" r="55%"><stop offset="0%" stop-color="#DCE1E8" stop-opacity="0.16"/><stop offset="100%" stop-color="#DCE1E8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <rect width="640" height="480" fill="url(#glow)"/>
+  <g opacity="0.08" stroke="#FFFFFF" stroke-width="1">
+    <path d="M0 80H640M0 160H640M0 240H640M0 320H640M0 400H640M80 0V480M160 0V480M240 0V480M320 0V480M400 0V480M480 0V480M560 0V480"/>
+  </g>
+  <!-- House Wall Side -->
+  <rect x="440" y="96" width="125" height="284" fill="#252933" stroke="#646E7D" stroke-width="2"/>
+  <rect x="472" y="198" width="60" height="100" rx="2" fill="#141820" stroke="url(#gold)" stroke-width="3"/>
+  <!-- Slanted Canopy Roof -->
+  <polygon points="86,158 456,118 456,142 86,184" fill="url(#roof)"/>
+  <polygon points="86,158 456,118 470,130 98,170" fill="#F0F4F8" opacity="0.25"/>
+  <!-- Ribbed Alderon Lines -->
+  <g stroke="url(#gold)" stroke-width="3" opacity="0.85">
+    <line x1="120" y1="154" x2="120" y2="180"/>
+    <line x1="190" y1="147" x2="190" y2="173"/>
+    <line x1="260" y1="139" x2="260" y2="165"/>
+    <line x1="330" y1="131" x2="330" y2="157"/>
+    <line x1="400" y1="123" x2="400" y2="149"/>
+  </g>
+  <!-- Canopy Steel Columns -->
+  <rect x="108" y="182" width="16" height="198" fill="#D5DCE6"/>
+  <rect x="262" y="164" width="16" height="216" fill="#B6C0CD"/>
+  <!-- Diagonal Brace -->
+  <line x1="124" y1="226" x2="172" y2="176" stroke="url(#gold)" stroke-width="5"/>
+  <line x1="278" y1="208" x2="324" y2="158" stroke="url(#gold)" stroke-width="5"/>
+  <!-- Carport Floor -->
+  <line x1="60" y1="382" x2="585" y2="382" stroke="url(#gold)" stroke-width="3.5" opacity="0.85"/>
+</svg>

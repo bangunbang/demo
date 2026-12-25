@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#20232B"/><stop offset="100%" stop-color="#101115"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F6DC8C"/><stop offset="100%" stop-color="#A8821A"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4A5A6B" stop-opacity="0.45"/><stop offset="50%" stop-color="#DCE4EE" stop-opacity="0.18"/><stop offset="100%" stop-color="#1B222C" stop-opacity="0.65"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="30%" r="55%"><stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22"/><stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <rect width="640" height="480" fill="url(#glow)"/>
+  <g opacity="0.08" stroke="#FFFFFF" stroke-width="1">
+    <path d="M0 80H640M0 160H640M0 240H640M0 320H640M0 400H640M80 0V480M160 0V480M240 0V480M320 0V480M400 0V480M480 0V480M560 0V480"/>
+  </g>
+  <!-- Outer Aluminum Frame -->
+  <rect x="130" y="70" width="380" height="310" rx="4" fill="#0B0C0F" stroke="url(#gold)" stroke-width="10"/>
+  <!-- Left & Right Sliding Panels -->
+  <rect x="148" y="88" width="166" height="274" fill="url(#glass)" stroke="#C9D2DE" stroke-width="5"/>
+  <rect x="326" y="88" width="166" height="274" fill="url(#glass)" stroke="#E4EAF2" stroke-width="5"/>
+  <!-- Diagonal Glass Reflections -->
+  <polygon points="168,88 228,88 148,218 148,158" fill="#FFFFFF" opacity="0.09"/>
+  <polygon points="356,88 426,88 326,238 326,178" fill="#FFFFFF" opacity="0.11"/>
+  <!-- Horizontal Mullions -->
+  <line x1="148" y1="225" x2="314" y2="225" stroke="#9EA8B7" stroke-width="4"/>
+  <line x1="326" y1="225" x2="492" y2="225" stroke="#C9D2DE" stroke-width="4"/>
+  <!-- Handles -->
+  <rect x="292" y="198" width="8" height="58" rx="3" fill="url(#gold)"/>
+  <rect x="340" y="198" width="8" height="58" rx="3" fill="url(#gold)"/>
+  <!-- Floor Line -->
+  <line x1="80" y1="384" x2="560" y2="384" stroke="url(#gold)" stroke-width="3" opacity="0.7"/>
+  <!-- Slide Arrow Indicator -->
+  <g stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M275 415H365M355 407L365 415L355 423M285 407L275 415L285 423"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#221E19"/><stop offset="100%" stop-color="#11100E"/></linearGradient>
+    <linearGradient id="wood1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#A67A46"/><stop offset="50%" stop-color="#C99C61"/><stop offset="100%" stop-color="#8A6234"/></linearGradient>
+    <linearGradient id="wood2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#966C3C"/><stop offset="50%" stop-color="#BA8E56"/><stop offset="100%" stop-color="#7B552B"/></linearGradient>
+    <radialGradient id="lamp" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFF5D1"/><stop offset="45%" stop-color="#F6DC8C" stop-opacity="0.7"/><stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <!-- Perspective PVC Planks -->
+  <g transform="translate(80, 62)">
+    <rect x="0" y="0" width="480" height="44" rx="2" fill="url(#wood1)" stroke="#3B2B18" stroke-width="2"/>
+    <rect x="0" y="48" width="480" height="44" rx="2" fill="url(#wood2)" stroke="#3B2B18" stroke-width="2"/>
+    <rect x="0" y="96" width="480" height="44" rx="2" fill="url(#wood1)" stroke="#3B2B18" stroke-width="2"/>
+    <rect x="0" y="144" width="480" height="44" rx="2" fill="url(#wood2)" stroke="#3B2B18" stroke-width="2"/>
+    <rect x="0" y="192" width="480" height="44" rx="2" fill="url(#wood1)" stroke="#3B2B18" stroke-width="2"/>
+    <rect x="0" y="240" width="480" height="44" rx="2" fill="url(#wood2)" stroke="#3B2B18" stroke-width="2"/>
+    <!-- Frame List Profil -->
+    <rect x="-8" y="-8" width="496" height="300" rx="6" fill="none" stroke="#F3D37A" stroke-width="6"/>
+    <!-- Warm LED Downlights -->
+    <circle cx="110" cy="70" r="54" fill="url(#lamp)"/>
+    <circle cx="110" cy="70" r="14" fill="#FFF8DD" stroke="#D4AF37" stroke-width="3"/>
+    <circle cx="370" cy="70" r="54" fill="url(#lamp)"/>
+    <circle cx="370" cy="70" r="14" fill="#FFF8DD" stroke="#D4AF37" stroke-width="3"/>
+    <circle cx="110" cy="214" r="54" fill="url(#lamp)"/>
+    <circle cx="110" cy="214" r="14" fill="#FFF8DD" stroke="#D4AF37" stroke-width="3"/>
+    <circle cx="370" cy="214" r="54" fill="url(#lamp)"/>
+    <circle cx="370" cy="214" r="14" fill="#FFF8DD" stroke="#D4AF37" stroke-width="3"/>
+  </g>
+  <line x1="90" y1="398" x2="550" y2="398" stroke="#F3D37A" stroke-width="3" opacity="0.7"/>
+</svg>
